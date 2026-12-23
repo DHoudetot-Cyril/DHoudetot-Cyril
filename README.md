@@ -66,7 +66,7 @@ Traces **Langfuse**, monitoring **Prometheus/Grafana**, évaluation **DeepEval**
 
 #### 🎓 [RAG École](https://github.com/DHoudetot-Cyril/rag-ecole)
 Assistant documentaire **sourcé** pour une école, avec **deux niveaux d'accès étanches** (élèves / direction).
-43 tests, CI, évaluation de la recherche (Hit@k, MRR).
+161 tests, CI, évaluation de la recherche (Hit@k, MRR).
 
 `RAG` `Qdrant` `FastAPI` `vLLM`
 
@@ -89,6 +89,37 @@ Déploiement **automatisé** d'une architecture web 3-tiers sur AWS : bastion Ng
 Rôles Ansible et scripts de test.
 
 `Ansible` `AWS` `Nginx` `Linux`
+
+</td>
+</tr>
+</table>
+
+### 🔐 IA × cybersécurité
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 🧱 [mcp-rempart](https://github.com/DHoudetot-Cyril/mcp-rempart)
+Un **pare-feu entre une IA et ses outils MCP** : il bloque les actions dangereuses ou demande l'accord d'un humain, et tient un journal où toute modification se voit.
+
+`MCP` `Python` `prompt injection`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🎯 [rag-redteam](https://github.com/DHoudetot-Cyril/rag-redteam)
+**25 attaques** contre mon propre RAG École. Une vraie fuite de données trouvée, corrigée, puis mesurée : de **66 % à 0 %** de réussite.
+
+`red team` `RAG` `évaluation`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🍯 [honeypot-ia](https://github.com/DHoudetot-Cyril/honeypot-ia)
+Un **faux serveur SSH** qui piège les attaquants. Un LLM local résume chaque attaque et la classe selon **MITRE ATT&CK**.
+
+`Kubernetes` `Terraform` `llama.cpp`
 
 </td>
 </tr>
