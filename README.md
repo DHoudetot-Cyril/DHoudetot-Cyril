@@ -53,6 +53,17 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🏭 [plc-mcp](https://github.com/DHoudetot-Cyril/plc-mcp)
+Un serveur **MCP** pour interroger un **automate industriel** en langage naturel : lecture, historique, diagnostic d'arrêt et écritures sous garde-fous.
+Simulateur de ligne de production inclus. Il peut être protégé par [mcp-rempart](https://github.com/DHoudetot-Cyril/mcp-rempart).
+
+`MCP` `OPC UA` `Python` `Docker`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🧭 [JobMatch Agent](https://github.com/DHoudetot-Cyril/jobmatch-agent)
